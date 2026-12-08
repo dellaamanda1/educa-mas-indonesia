@@ -1,0 +1,5 @@
+{
+  "dependencies": ["."],
+  "graphs": {"educa_mas": "./app/graph.py:graph"},
+  "env": ".env"
+}

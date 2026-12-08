@@ -1,0 +1,44 @@
+# Kredensial dan konfigurasi lokal
+.env
+.env.*
+!/.env.example
+.envrc
+.netrc
+kaggle.json
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.codex/
+.agents/
+
+# Lingkungan Python dan cache pengembangan
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+build/
+dist/
+.vscode/
+
+# Data runtime dan arsip lokal
+.langgraph_api/
+/artifacts/
+/outputs/
+/archive*.zip
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.joblib
+*.log
